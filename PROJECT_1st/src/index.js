@@ -1,9 +1,6 @@
-require('dotenv').config({ path: './env' });
-
-import mongoose from 'mongoose';
-
-mongoose.connect('mongodb://localhost/myapp');
-
+// require('dotenv').config({ path: './env' });
+import dotenv from 'dotenv';
+dotenv.config({ path: './env' });
 import connectDB from './db';
 
 connectDB();
