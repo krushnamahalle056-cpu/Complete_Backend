@@ -1,14 +1,14 @@
 // require('dotenv').config({ path: './env' });
 import dotenv from 'dotenv';
 dotenv.config({ path: './env' });
-import connectDB from './db';
+import connectDB from '../db/index.js';
 
 connectDB();
 
 // second approach
 
 import mongoose from 'mongoose';
-import { DB_NAME } from './constants';
+import { DB_NAME } from './constants.js';
 import express from 'express';
 
 const app = express();
