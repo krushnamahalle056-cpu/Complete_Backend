@@ -6,13 +6,25 @@ const categorySchema = new mongoose.Schema(
       type: String,
       required: true,
       unique: true,
+      trim: true,
     },
+
+    slug: {
+      type: String,
+      unique: true,
+      lowercase: true,
+      trim: true,
+    },
+
     description: {
       type: String,
-      required: true,
+      trim: true,
+      default: "",
     },
+
     image: {
       type: String,
+      default: "",
     },
   },
   {
